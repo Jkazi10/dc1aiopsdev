@@ -1,4 +1,4 @@
-namespace: cp4aiops
+namespace: dc1aiopsdev
 
 gitops:
   namespaceScoped: false
@@ -19,15 +19,15 @@ installation:
     storageClassLargeBlock: ocs-storagecluster-ceph-rbd
     topologyModel: application
     license:
-      accept: ''
+      accept: ""
     pakModules:
-    - name: aiopsFoundation
-      enabled: true
-    - name: applicationManager
-      enabled: true
-    - name: aiManager
-      enabled: true
-    - name: connection
-      enabled: false
-    - name: logAnomalyDetection
-      enabled: false
+      - name: aiopsFoundation
+        enabled: true
+      - name: applicationManager
+        enabled: true
+      - name: aiManager
+        enabled: true
+      - name: connection
+        enabled: false
+      - name: logAnomalyDetection
+        enabled: false
